@@ -37,8 +37,14 @@ export default function AppHeader() {
         className="sticky top-0 z-40 bg-gradient-to-l from-primary-700 via-primary-600 to-accent-600 text-white shadow-lg"
       >
         <div className="flex items-center gap-3 px-4 py-3 max-w-3xl mx-auto">
-          {/* Church logo (uploaded picture) */}
-          <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-full bg-white ring-2 ring-gold-300/70">
+          {/* Church logo (uploaded picture) — tap = go to الرئيسية */}
+          <Link
+            id="header-logo-home"
+            href="/"
+            aria-label="الرئيسية"
+            title="الرئيسية"
+            className="relative block h-12 w-12 shrink-0 overflow-hidden rounded-full bg-white ring-2 ring-gold-300/70 transition active:scale-95 focus:outline-none focus-visible:ring-4"
+          >
             <Image
               src={church?.logo_url ?? dioceseLogo(96)}
               alt={church?.name ?? `شعار ${BRANDING.dioceseName}`}
@@ -46,7 +52,7 @@ export default function AppHeader() {
               sizes="48px"
               className="object-cover"
             />
-          </div>
+          </Link>
 
           {/* Church name + service name below it */}
           <div className="flex-1 min-w-0">
