@@ -2543,4 +2543,3 @@ Cause: raw phone photos (up to 4 MB) were uploaded as-is to the public `photos` 
 - **Branding icon/logo** — `/branding/{icon|logo}/{size}` now proxies the configured image through the Worker and the Cloudflare edge cache instead of redirecting every client to Supabase.
 - **List images** — plain `<img>` avatars in stats/results are `loading="lazy"`.
 - Tests: `npm test` (includes `src/lib/__tests__/image-compress.test.ts`).
-123
